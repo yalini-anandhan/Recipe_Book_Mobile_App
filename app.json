@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "Recipe Book",
+    "slug": "recipe-book-mobile",
+    "version": "1.0.0",
+    "orientation": "default",
+    "userInterfaceStyle": "light"
+  }
+}

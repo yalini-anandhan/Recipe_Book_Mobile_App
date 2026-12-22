@@ -1,0 +1,330 @@
+{
+  "recipes": [
+    {
+      "id": 1,
+      "name": "Kanda Poha",
+      "category": "Breakfast",
+      "time_minutes": 20,
+      "servings": 2,
+      "vegetarian": true,
+      "image_asset": "assets/images/poha.png",
+      "image_url": "https://virtualwork.in/project-files/app-development/recipe-images/poha.png",
+      "ingredients": [
+        "2 cups thick poha (flattened rice)",
+        "1 onion, chopped",
+        "1 green chilli",
+        "1/2 tsp mustard seeds",
+        "1/4 tsp turmeric",
+        "2 tbsp peanuts",
+        "Curry leaves",
+        "Salt and lemon juice",
+        "Coriander leaves"
+      ],
+      "steps": [
+        "Rinse the poha in a sieve and let it drain for 5 minutes.",
+        "Heat oil, add mustard seeds, peanuts and curry leaves.",
+        "Add onion and chilli and cook until soft.",
+        "Add turmeric and salt, then the poha. Mix gently for 2-3 minutes.",
+        "Finish with lemon juice and coriander."
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Idli with Sambar",
+      "category": "Breakfast",
+      "time_minutes": 30,
+      "servings": 3,
+      "vegetarian": true,
+      "image_asset": "assets/images/idli.png",
+      "image_url": "https://virtualwork.in/project-files/app-development/recipe-images/idli.png",
+      "ingredients": [
+        "12 idlis (from batter or a ready mix)",
+        "1 cup toor dal, cooked",
+        "1 cup mixed vegetables",
+        "1 tbsp sambar powder",
+        "Tamarind water",
+        "Mustard seeds and curry leaves"
+      ],
+      "steps": [
+        "Steam the idlis for 10-12 minutes.",
+        "Boil the vegetables with tamarind water and sambar powder.",
+        "Add the cooked dal and simmer for 5 minutes.",
+        "Temper with mustard seeds and curry leaves.",
+        "Serve the idlis with hot sambar."
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Masala Dosa",
+      "category": "Breakfast",
+      "time_minutes": 40,
+      "servings": 4,
+      "vegetarian": true,
+      "image_asset": "assets/images/dosa.png",
+      "image_url": "https://virtualwork.in/project-files/app-development/recipe-images/dosa.png",
+      "ingredients": [
+        "Dosa batter",
+        "3 boiled potatoes",
+        "1 onion",
+        "Mustard seeds",
+        "Turmeric",
+        "Green chilli",
+        "Oil or ghee"
+      ],
+      "steps": [
+        "Make the filling: temper mustard seeds, add onion, chilli, turmeric and mashed potato.",
+        "Heat a flat pan and spread a ladle of batter thinly.",
+        "Drizzle oil and cook until golden.",
+        "Add filling, fold and serve with chutney."
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Banana Pancakes",
+      "category": "Breakfast",
+      "time_minutes": 25,
+      "servings": 2,
+      "vegetarian": true,
+      "image_asset": "assets/images/pancakes.png",
+      "image_url": "https://virtualwork.in/project-files/app-development/recipe-images/pancakes.png",
+      "ingredients": [
+        "1 ripe banana",
+        "1 cup flour",
+        "1 cup milk",
+        "1 tbsp sugar",
+        "1 tsp baking powder",
+        "A pinch of salt",
+        "Honey to serve"
+      ],
+      "steps": [
+        "Mash the banana and whisk with milk.",
+        "Mix in flour, sugar, baking powder and salt.",
+        "Cook small ladles of batter on a greased pan, 2 minutes per side.",
+        "Serve with banana slices and honey."
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Vegetable Biryani",
+      "category": "Lunch",
+      "time_minutes": 50,
+      "servings": 4,
+      "vegetarian": true,
+      "image_asset": "assets/images/biryani.png",
+      "image_url": "https://virtualwork.in/project-files/app-development/recipe-images/biryani.png",
+      "ingredients": [
+        "2 cups basmati rice",
+        "2 cups mixed vegetables",
+        "1 cup yoghurt",
+        "2 onions, sliced",
+        "Biryani spices",
+        "Saffron in warm milk",
+        "Mint leaves"
+      ],
+      "steps": [
+        "Soak the rice for 20 minutes, then par-boil it.",
+        "Cook the onions until brown; add vegetables, yoghurt and spices.",
+        "Layer rice over the vegetables, add saffron milk and mint.",
+        "Cover and cook on low heat for 20 minutes."
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Dal Tadka",
+      "category": "Lunch",
+      "time_minutes": 35,
+      "servings": 4,
+      "vegetarian": true,
+      "image_asset": "assets/images/dal.png",
+      "image_url": "https://virtualwork.in/project-files/app-development/recipe-images/dal.png",
+      "ingredients": [
+        "1 cup toor dal",
+        "1 tomato",
+        "1 onion",
+        "1 tsp cumin seeds",
+        "2 garlic cloves",
+        "1 dry red chilli",
+        "Ghee",
+        "Turmeric and salt"
+      ],
+      "steps": [
+        "Pressure cook the dal with turmeric and salt.",
+        "Cook onion and tomato until soft and add to the dal.",
+        "Heat ghee, add cumin, garlic and red chilli.",
+        "Pour the tadka over the dal and serve hot."
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Paneer Tikka",
+      "category": "Snacks",
+      "time_minutes": 45,
+      "servings": 3,
+      "vegetarian": true,
+      "image_asset": "assets/images/paneer.png",
+      "image_url": "https://virtualwork.in/project-files/app-development/recipe-images/paneer.png",
+      "ingredients": [
+        "250 g paneer, cubed",
+        "1 capsicum",
+        "1 onion",
+        "1/2 cup thick yoghurt",
+        "1 tbsp tikka masala",
+        "Lemon juice",
+        "Skewers"
+      ],
+      "steps": [
+        "Mix yoghurt, masala, lemon juice and salt.",
+        "Coat the paneer and vegetables and rest for 30 minutes.",
+        "Thread onto skewers.",
+        "Grill or bake at 220 C for 12-15 minutes, turning once."
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Samosa",
+      "category": "Snacks",
+      "time_minutes": 60,
+      "servings": 6,
+      "vegetarian": true,
+      "image_asset": "assets/images/samosa.png",
+      "image_url": "https://virtualwork.in/project-files/app-development/recipe-images/samosa.png",
+      "ingredients": [
+        "2 cups flour",
+        "4 tbsp oil",
+        "4 boiled potatoes",
+        "1/2 cup peas",
+        "Garam masala",
+        "Cumin and coriander seeds",
+        "Oil for frying"
+      ],
+      "steps": [
+        "Make a stiff dough with flour, oil, salt and water; rest it.",
+        "Cook potatoes and peas with spices for the filling.",
+        "Roll, cut, shape cones and fill them.",
+        "Fry on medium heat until golden."
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Fruit Salad",
+      "category": "Dessert",
+      "time_minutes": 15,
+      "servings": 3,
+      "vegetarian": true,
+      "image_asset": "assets/images/fruit.png",
+      "image_url": "https://virtualwork.in/project-files/app-development/recipe-images/fruit.png",
+      "ingredients": [
+        "1 apple",
+        "1 banana",
+        "1 cup grapes",
+        "1 orange",
+        "1 cup papaya",
+        "Honey",
+        "Chaat masala (optional)"
+      ],
+      "steps": [
+        "Wash and chop all the fruit.",
+        "Mix in a bowl with a little honey.",
+        "Add a pinch of chaat masala if you like.",
+        "Chill for 10 minutes and serve."
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Lemon Rice",
+      "category": "Lunch",
+      "time_minutes": 20,
+      "servings": 3,
+      "vegetarian": true,
+      "image_asset": "assets/images/lemon-rice.png",
+      "image_url": "https://virtualwork.in/project-files/app-development/recipe-images/lemon-rice.png",
+      "ingredients": [
+        "3 cups cooked rice",
+        "2 lemons",
+        "2 tbsp peanuts",
+        "1 tsp mustard seeds",
+        "1 tsp chana dal",
+        "Curry leaves",
+        "Turmeric"
+      ],
+      "steps": [
+        "Heat oil; add mustard seeds, chana dal, peanuts and curry leaves.",
+        "Add turmeric and switch off the heat.",
+        "Mix in the rice, salt and lemon juice."
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Chole",
+      "category": "Dinner",
+      "time_minutes": 50,
+      "servings": 4,
+      "vegetarian": true,
+      "image_asset": "assets/images/chole.png",
+      "image_url": "https://virtualwork.in/project-files/app-development/recipe-images/chole.png",
+      "ingredients": [
+        "2 cups chickpeas, soaked overnight",
+        "2 onions",
+        "2 tomatoes",
+        "Ginger-garlic paste",
+        "Chole masala",
+        "Tea bag (for colour)"
+      ],
+      "steps": [
+        "Pressure cook the chickpeas with a tea bag.",
+        "Cook onion, ginger-garlic and tomatoes into a thick masala.",
+        "Add the chickpeas and masala; simmer for 15 minutes.",
+        "Garnish with onion rings and coriander."
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Gulab Jamun",
+      "category": "Dessert",
+      "time_minutes": 45,
+      "servings": 6,
+      "vegetarian": true,
+      "image_asset": "assets/images/gulab-jamun.png",
+      "image_url": "https://virtualwork.in/project-files/app-development/recipe-images/missing-gulab-jamun.png",
+      "ingredients": [
+        "1 cup milk powder",
+        "1/4 cup flour",
+        "2 tbsp ghee",
+        "Milk to knead",
+        "1.5 cups sugar",
+        "Cardamom",
+        "Oil for frying"
+      ],
+      "steps": [
+        "Make syrup: boil sugar with water and cardamom for 5 minutes.",
+        "Knead milk powder, flour and ghee into a soft dough with milk.",
+        "Make smooth balls and fry on low heat until dark golden.",
+        "Soak in warm syrup for 30 minutes."
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Grandma's Extra Special Slow-Cooked Rajma Masala with Jeera Rice and Pickled Onions",
+      "category": "Dinner",
+      "time_minutes": 90,
+      "servings": 4,
+      "vegetarian": true,
+      "image_asset": "assets/images/chole.png",
+      "image_url": "https://virtualwork.in/project-files/app-development/recipe-images/chole.png",
+      "ingredients": [
+        "2 cups rajma, soaked overnight",
+        "2 onions",
+        "3 tomatoes",
+        "Ginger-garlic paste",
+        "Rajma masala",
+        "Cumin rice to serve"
+      ],
+      "steps": [
+        "Pressure cook the rajma until soft.",
+        "Make a masala with onion, ginger-garlic and tomato.",
+        "Simmer the rajma in the masala for 20 minutes.",
+        "Serve with jeera rice and pickled onions."
+      ]
+    }
+  ]
+}
